@@ -1,6 +1,6 @@
 # Introduction
 
-The following document describes how the Tamgu code (탐구) was implemented. This document is intended for anyone wishing to discover the inner working principle of the interpreter. While reading this document may shed light on Tamgu's implementation choices, it is not mandatory to read it in order to use the language.
+The following document describes how the Tamgu code (탐구) was implemented. This document is intended for anyone wishing to discover the inner working principles of the interpreter. While reading this document may shed light on Tamgu's implementation choices, it is not mandatory to read it in order to use the language.
 
 
 # Code organization
