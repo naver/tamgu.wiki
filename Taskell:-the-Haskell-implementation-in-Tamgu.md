@@ -68,4 +68,24 @@ We will implement the function: joined which transforms a vector into a string.
 <joined(v) = x | x <- v>
 ```
 
- 
+ ## Data Structures
+
+Taskell also accepts data structure definition together with their derivations and their methods. Below is an example of a piece of code that computes the right surface for the right object:
+
+```Haskell
+//We first create a Shape object with two derivations: Circle and Rectangle
+//They can display their content hence "Show"
+
+<data Shape = Circle float float float  | Rectangle float float float float deriving (Show)>
+
+//A Surface takes a Shape as input and returns a float
+<Surface :: Shape -> float>
+<Surface(Circle _ _ r) = 2π×r²> //only the radius is useful
+<Surface(Rectangle x y xx yy) = abs(xx-x) × abs(yy-y)>
+
+
+float c=Surface(<Circle 10 20 30>); //we compute the surface for a circle
+
+float r=Surface(<Rectangle 20 20 40 40>); //we compute the surface for a rectangle
+```
+
