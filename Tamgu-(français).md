@@ -1,6 +1,6 @@
 # TAMGU
 
-Aujourd'hui, grâce aux algorithmes de Machine Learning, la reconnaissance vocale ou la traduction automatique sont entrées dans la vie de millions de gens. Hélas, pour que ces algorithmes puissent fonctionner de façon optimale, il faut leur fournir des données annotées, beaucoup de données annotées et structurées.
+Aujourd'hui, grâce aux algorithmes d'Apprentissage Machine, la reconnaissance vocale ou la traduction automatique sont entrées dans la vie de millions de gens. Hélas, pour que ces algorithmes puissent fonctionner de façon optimale, il faut leur fournir des données annotées, beaucoup de données annotées et structurées.
 Ce problème est au coeur de la plupart des équipes d'Intelligence Artificielle à la travers le monde. Comment disposer de suffisamment de données pour entrainer des modèles efficaces et fiables d'apprentissage machine ?
  
 L’une des solutions est de générer ces corpus automatiquement grâce à des outils sur mesure. Christopher Ré (PR à Stanford) a d’ailleurs donné un nom à cette approche: le Data Programming. On oppose désormais les corpus annotés à la main par des êtres humains aux corpus créés semi-automatiquement part des moyens artificiels: Gold Standards vs Silver Standards. 
@@ -12,7 +12,7 @@ Mon principal axe de recherche depuis le début de mes études est le domaine de
 
 ## Tamgu
 
-Tamgu est né de ces réflexions. Il est aussi né de mes discussions avec les gens du Machine Learning pour identifier les problèmes les plus fréquents et la façon de les résoudre. En quelques mots, de façon très simplifiée, le Machine Learning a besoin de corpus annotés dans lesquels des patterns récurrents de mots sont identifiés et étiquetés. Il a encore besoin de corpus synthétiques dans lesquels des données textuelles sont générées en suivant des grammaires spécifiques. En particulier, en traduction automatique, il peut être très intéressant de disposer de corpus bruités, des corpus où l’on introduit de façon artificielle des erreurs connues de façon à ce que le modèle puisse apprendre à les reconnaitre et à les traduire correctement.
+Tamgu est né de ces réflexions. Il est aussi né de mes discussions avec les gens de l'Apprentissage Machine pour identifier les problèmes les plus fréquents et la façon de les résoudre. En quelques mots, de façon très simplifiée, l'Apprentissage Machine a besoin de corpus annotés dans lesquels des patterns récurrents de mots sont identifiés et étiquetés. Il a encore besoin de corpus synthétiques dans lesquels des données textuelles sont générées en suivant des grammaires spécifiques. En particulier, en traduction automatique, il peut être très intéressant de disposer de corpus bruités, des corpus où l’on introduit de façon artificielle des erreurs connues de façon à ce que le modèle puisse apprendre à les reconnaitre et à les traduire correctement.
 
 ### FIL
 
