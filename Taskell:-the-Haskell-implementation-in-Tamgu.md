@@ -26,7 +26,7 @@ You can also iterate on an external vector to perform your own operations:
 
 ```Haskell
 vector v =[1..10];
-vector vv = < x*2 | | x <- v>;
+vector vv = < x*2 | x <- v>;
 ```
 
 ### Check Values
@@ -35,7 +35,7 @@ Your expression can also be used to filter out some values:
 
 ```Haskell
 vector v =[1..10];
-vector vv = < x*2 | | x <- v, odd(x)>;
+vector vv = < x*2 | x <- v, odd(x)>;
 ```
 
 In the above example, we only keep and compute odd values.
