@@ -20,14 +20,25 @@ The line above will stow in v the values: [2,3,4,5,6,7,8,9,10,11].
 
 Most of Haskell's operators have been integrated: filter, take, takeWhile, takeWhile, fold etc.
 
-#### Iterate
+### Iterate
 
 You can also iterate on an external vector to perform your own operations:
 
 ```Haskell
-vector v =[1...10];
+vector v =[1..10];
 vector vv = < x*2 | | x <- v>;
 ```
+
+### Check Values
+
+Your expression can also be used to filter out some values:
+
+```Haskell
+vector v =[1..10];
+vector vv = < x*2 | | x <- v, odd(x)>;
+```
+
+In the above example, we only keep and compute odd values.
 
 ## Functions
 
@@ -37,7 +48,7 @@ A function is declared as follows:
 <addstr(x,y) = x+y>
 ```
 
-## Typing
+### Typing
 
 To type the parameters, you must declare before declaring your function, a structure that describes what the function receives and what it returns:
 
