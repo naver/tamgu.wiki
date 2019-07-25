@@ -76,7 +76,9 @@ Taskell also accepts data structure definition together with their derivations a
 //We first create a Shape object with two derivations: Circle and Rectangle
 //They can display their content hence "Show"
 
-<data Shape = Circle float float float  | Rectangle float float float float deriving (Show)>
+<data Shape = Circle float float float  | 
+              Rectangle float float float float
+              deriving (Show)>
 
 //A Surface takes a Shape as input and returns a float
 <Surface :: Shape -> float>
