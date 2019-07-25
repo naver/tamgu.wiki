@@ -24,7 +24,7 @@ Most of Haskell's operators have been integrated: filter, take, takeWhile, takeW
 
 You can also iterate on an external vector to perform your own operations:
 
-```
+```Haskell
 vector v =[1...10];
 vector vv = < x*2 | | x <- v>;
 ```
@@ -33,7 +33,7 @@ vector vv = < x*2 | | x <- v>;
 
 A function is declared as follows:
 
-```
+```Haskell
 <addstr(x,y) = x+y>
 ```
 
@@ -41,7 +41,7 @@ A function is declared as follows:
 
 To type the parameters, you must declare before declaring your function, a structure that describes what the function receives and what it returns:
 
-```
+```Haskell
 <addstr:: string -> string -> string -> string>
 <addstr(x,y) = x+y>
 ```
@@ -52,7 +52,9 @@ Let's take an example:
 
 We will implement the function: joined which transforms a vector into a string.
 
+```Haskell
 <joined:: vector -> string>
 <joined(v) = x | x <- v>
+```
 
  
