@@ -12,7 +12,7 @@ Mon principal axe de recherche depuis le début de mes études est le domaine de
 
 ## Tamgu
 
-Tamgu est né de ces réflexions. Il est aussi né de mes discussions avec les gens de l'Apprentissage Machine pour identifier les problèmes les plus fréquents et la façon de les résoudre. En quelques mots, de façon très simplifiée, l'Apprentissage Machine a besoin de corpus annotés dans lesquels des patterns récurrents de mots sont identifiés et étiquetés. Il a encore besoin de corpus synthétiques dans lesquels des données textuelles sont générées en suivant des grammaires spécifiques. En particulier, en traduction automatique, il peut être très intéressant de disposer de corpus bruités, des corpus où l’on introduit de façon artificielle des erreurs connues de façon à ce que le modèle puisse apprendre à les reconnaitre et à les traduire correctement.
+Tamgu est né de ces réflexions. Il est aussi né de mes discussions avec les gens du monde de l'Apprentissage Machine pour identifier les problèmes les plus fréquents et la façon de les résoudre. En quelques mots, de façon très simplifiée, l'Apprentissage Machine a besoin de corpus annotés dans lesquels des patterns récurrents de mots sont identifiés et étiquetés. Il a encore besoin de corpus synthétiques dans lesquels des données textuelles sont générées en suivant des grammaires spécifiques. En particulier, en traduction automatique, il peut être très intéressant de disposer de corpus bruités, des corpus où l’on introduit de façon artificielle des erreurs connues de façon à ce que le modèle puisse apprendre à les reconnaitre et à les traduire correctement.
 
 ### FIL
 
