@@ -5,11 +5,11 @@ We have integrated into Tamgu a real predicate engine, close to Prolog. Not only
 ## Some differences
 If Tamgu's Prolog is quite close to the Edinburgh syntax, there are some minor differences. In particular, the notion of atoms and variables has been slightly modified. First of all, Tamgu does not know the notion of atoms, which are replaced here by Tamgu strings. Then, the variable names are replaced by a canonical form: ?X, a little like SPARQL.
 
-Thus the clause: parent (mary, john) is replaced by: parent ("mary", "john"). 
+Thus the clause: _parent(mary, john)_ is replaced by _parent ("mary", "john")_. 
 
-In the same way, the clause: parent(Mother,Son) where the presence of a capital letter indicates that Mother and Son are variables is replaced by parent(?Mother,?Son).
+In the same way, the clause: _parent(Mother,Son)_ where the presence of a capital letter indicates that _Mother_ and _Son_ are variables is replaced by _parent(?Mother,?Son)_.
 
-#### Variables
+### Variables
 The presence of "?" at the beginning of the variable allows differentiating between purely Prolog variables and Tamgu variables.
 
 In particular, Tamgu accepts the following code:
@@ -23,7 +23,7 @@ vector v = parent(?X,?Y);
 
 v is now [parent ("Jean", "Pierre")]
 
-#### Objects
+### Objects
 
 Predicates can work with any types of object. For some of them, such as vectors or terms, the unification mechanism has been modified so that their processing is specifically Prolog. On the other hand, for the other objects, unification is reduced to a simple comparison of equality.
  
