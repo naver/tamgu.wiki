@@ -5,9 +5,9 @@ Nous avons intégré dans Tamgu un véritable moteur de prédicats, proche de Pr
 ## Quelques différences
 Si le Prolog de Tamgu est assez proche de la syntaxe d'Edimbourg, il y a quelques différences mineures. En particulier, la notion d'atomes et de variables a été légèrement remaniées. Tout d'abord, Tamgu ne connait pas la notion d'atomes, qui sont ici remplacés par des chaînes de caractères Tamgu. Ensuite, les noms de variables sont remplacé par une forme canonique: ?X, un peu à la façon de SPARQL.
 
-Ainsi la clause: parent(marie,jean) est remplacé par: parent("marie","jean"). 
+Ainsi la clause: _parent(marie,jean)_ est remplacé par: _parent("marie","jean")_. 
 
-De la même façon, la clause: parent(Mere,Fils) où la présence d'une majuscule indique que Mere et Fils sont des variables est remplacé par parent(?Mere,?Fils).
+De la même façon, la clause: _parent(Mere,Fils)_ où la présence d'une majuscule indique que _Mere_ et _Fils_ sont des variables est remplacé par _parent(?Mere,?Fils)_.
 
 ### Variables
 La présence de ? en début de variable permet de différencier les variables purement Prolog des variables Tamgu.
