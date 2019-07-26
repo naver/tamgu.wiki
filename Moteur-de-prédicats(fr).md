@@ -14,7 +14,7 @@ La présence de ? en début de variable permet de différencier les variables pu
 
 En particulier, Tamgu accepte les choses suivantes:
 
-```
+```Prolog
 string père = "Jean";
 parent(père,"Pierre").
 
@@ -65,7 +65,7 @@ Dans le cas ci-dessus, _println_ est appelé dans la clause et affiche le conten
 ### Utiliser sa propre fonction
 On peut encore définir sa propre fonction. Cette fonction doit renvoyer Vrai ou Faux. Si elle renvoie Faux, elle fera échouer l'évaluation de la clause.
 
-```
+```Prolog
 function tst(int i, int j) {
    if (i > j)
        return true;
