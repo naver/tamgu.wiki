@@ -31,7 +31,7 @@ Il existe différente façon d'appeler du Prolog depuis Tamgu, selon que l'on ve
 
 Si la variable de réception est un Booléen alors Tamgu s'arrêtera à la première unification complète. Si la variable est en revanche un conteneur, Tamgu effectuera toutes les évaluations.
 
-## DCG
+## DCG (Definite Clause Grammar)
 
 Un module DCG est aussi disponible. Les clauses DCG sont automatiquement traduites en appel Prolog.
 
