@@ -14,10 +14,12 @@ La présence de ? en début de variable permet de différencier les variables pu
 
 En particulier, Tamgu accepte les choses suivantes:
 
+```
 string père = "Jean";
 parent(père,"Pierre").
 
 vector v = parent(?X,?Y);
+```
 
 v vaut désormais [parent("Jean","Pierre")]
 
@@ -34,7 +36,7 @@ Si la variable de réception est un Booléen alors Tamgu s'arrêtera à la premi
 ## DCG (Definite Clause Grammar)
 
 Un module DCG est aussi disponible. Les clauses DCG sont automatiquement traduites en appel Prolog.
-
+```Prolog
 phrase --> groupe_nominal, groupe_verbal.
 groupe_nominal --> det, nom.
 groupe_verbal --> verbe, adjectif.
@@ -48,18 +50,22 @@ adjectif --> ["rouge"].
 verbe --> ["est"].
 
 vector v=phrase(?X,[]);
+```
 
 ## Appeler du Tamgu depuis Prolog
 
 Il est aussi possible d'appeler du Tamgu depuis une clause Prolog:
 
+```Prolog
 grandparent(?X,?Y) :- parent(?X,?Z), println(?Z), parent(?Z,?Y).
+```
 
 Dans le cas ci-dessus, _println_ est appelé dans la clause et affiche le contenu de la variable ?Z.
 
 ### Utiliser sa propre fonction
 On peut encore définir sa propre fonction. Cette fonction doit renvoyer Vrai ou Faux. Si elle renvoie Faux, elle fera échouer l'évaluation de la clause.
 
+```
 function tst(int i, int j) {
    if (i > j)
        return true;
@@ -67,5 +73,6 @@ function tst(int i, int j) {
 }
 
 check(?X,?Y) :- tst(?X,?Y), truc(?X,?Y).
+```
 
 Dans le cas ci-dessus, si l'interprétation de ?X est inférieur à ?Y alors check échouera.
