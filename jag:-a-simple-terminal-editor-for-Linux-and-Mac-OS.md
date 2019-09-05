@@ -1,26 +1,27 @@
 # jag editor help
 
-Jag is a terminal editor that provides syntactic colouring for programs in C++, Python and Tamgu.
+jag is a terminal editor that provides syntactic colouring for programs in C++, Python and Tamgu.
 
 ## Compiling it
 
-The Jag editor is based on the four following files:
+The Jag editor is based on the four following files (see src):
 
 ```
 jag.cxx
 jagmain.cxx
 jagrgx.cxx
-converson.cxx
+conversion.cxx
 ```
 
 There is a specific target in the Makefile: _make jag_ to compile a version for your platform.
 
 ## Download it
 
-Each archive for Linux and Mac OS comes with a pre-compiled version of Jag.
+Each archive of Tamgu for Linux and Mac OS comes with a pre-compiled version of jag.
 
 Mac OS: https://github.com/naver/tamgu/releases/tag/tamgu.macos
-Linux: 
+
+Linux: https://github.com/naver/tamgu/releases/tag/tamgu.linux
 
 
 ## Help
