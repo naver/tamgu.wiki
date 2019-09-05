@@ -19,6 +19,8 @@ There is a specific target in the Makefile: _make jag_ to compile a version for 
 
 Each archive for Linux and Mac OS comes with a pre-compiled version of Jag.
 
+Mac OS: https://github.com/naver/tamgu/releases/tag/tamgu.macos
+Linux: 
 
 
 ## Help
