@@ -13,10 +13,15 @@ jagrgx.cxx
 converson.cxx
 ```
 
-There is a specific target in the Makefile: make jag to compile a version for it.
+There is a specific target in the Makefile: _make jag_ to compile a version for your platform.
+
+## Download it
+
+Each archive for Linux and Mac OS comes with a pre-compiled version of Jag.
 
 
 
+## Help
 
 ```
    Commands
