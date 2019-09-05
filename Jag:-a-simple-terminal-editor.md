@@ -1,4 +1,23 @@
 # jag editor help
+
+Jag is a terminal editor that provides syntactic colouring for programs in C++, Python and Tamgu.
+
+## Compiling it
+
+The Jag editor is based on the four following files:
+
+```
+jag.cxx
+jagmain.cxx
+jagrgx.cxx
+converson.cxx
+```
+
+There is a specific target in the Makefile: make jag to compile a version for it.
+
+
+
+
 ```
    Commands
    	- Ctrl-k: delete from cursor up to the end of the line
