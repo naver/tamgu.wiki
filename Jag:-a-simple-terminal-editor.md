@@ -1,5 +1,5 @@
-jag editor help
-
+# jag editor help
+```
    Commands
    	- Ctrl-k: delete from cursor up to the end of the line
    	- Ctrl-d: delete a full line
@@ -54,3 +54,4 @@ jag editor help
    	- m%d      matches m0, m1,…,m9
    	- {%dab}   matches 1, a, 2, b
    	- {%dab}+  matches 1111a, a22a90ab
+```
