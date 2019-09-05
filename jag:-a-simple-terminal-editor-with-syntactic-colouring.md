@@ -19,10 +19,9 @@ There is a specific target in the Makefile: _make jag_ to compile a version for 
 
 Each archive of Tamgu for Linux and Mac OS comes with a pre-compiled version of jag.
 
-Mac OS: https://github.com/naver/tamgu/releases/tag/tamgu.macos
+However you can easily download your version from: https://github.com/naver/tamgu/releases/tag/tamgu.jag
 
-Linux: https://github.com/naver/tamgu/releases/tag/tamgu.linux
-
+Note that the archive comprises the four versions for each platform.
 
 ## Help
 
