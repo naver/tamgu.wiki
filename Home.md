@@ -1,1 +1,1 @@
-Welcome to the tamgu wiki!
+# [1.-IMPLEMENTATION-(en)](https://github.com/naver/tamgu/wiki/1.-IMPLEMENTATION-(en))
