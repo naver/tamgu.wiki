@@ -1,4 +1,4 @@
-# [1.-IMPLEMENTATION-(en)](https://github.com/naver/tamgu/wiki/1.-IMPLEMENTATION-(en))
+# [1.-IMPLEMENTATION](https://github.com/naver/tamgu/wiki/1.-IMPLEMENTATION-(en))
 ## [1.1 Compiling on Windows](https://github.com/naver/tamgu/wiki/1.1-Compiling-on-Windows)
 ## [1.2 Compiling-on Mac OS](https://github.com/naver/tamgu/wiki/1.2-Compiling-on-Mac-OS)
 ## [1.3 Compiling on Linux](https://github.com/naver/tamgu/wiki/1.3-Compiling-on-Linux)
@@ -7,3 +7,4 @@
 ## [1.6 Functional properties of objects](https://github.com/naver/tamgu/wiki/1.6-Functional-properties-of-objects-(en))
 # [2. Predicate Engine in Tamgu](https://github.com/naver/tamgu/wiki/2.-Predicate-Engine-in-Tamgu-(en))
 # [3. Taskell: the Haskell implementation in Tamgu](https://github.com/naver/tamgu/wiki/3.-Taskell:-the-Haskell-implementation-in-Tamgu-(en))
+# [4.-Speed up UTF8 string processing with Intel's intrinsics instructions](https://github.com/naver/tamgu/wiki/4.-Speed-up-UTF8-string-processing-with-Intel's-%22intrinsics%22-instructions-(en))
