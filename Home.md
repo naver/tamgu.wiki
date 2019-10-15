@@ -9,6 +9,7 @@
 ### [1.4 Compiling libraries(Linux-&-Mac-OS)](https://github.com/naver/tamgu/wiki/1.4-Compiling-libraries-(Linux-&-Mac-OS))
 ### [1.5 Compiling Python](https://github.com/naver/tamgu/wiki/1.5-Compiling-Python)
 ### [1.6 Functional properties of objects](https://github.com/naver/tamgu/wiki/1.6-Functional-properties-of-objects-(en))
+### [1.7 Tamgu as a scripting language](https://github.com/naver/tamgu/wiki/1.7-Tamgu-as-a-scripting-language)
 ## [2. Predicate Engine in Tamgu](https://github.com/naver/tamgu/wiki/2.-Predicate-Engine-in-Tamgu-(en))
 ## [3. Taskell: the Haskell implementation in Tamgu](https://github.com/naver/tamgu/wiki/3.-Taskell:-the-Haskell-implementation-in-Tamgu-(en))
 ## [4.-Speed up UTF8 string processing with Intel's intrinsics instructions](https://github.com/naver/tamgu/wiki/4.-Speed-up-UTF8-string-processing-with-Intel's-%22intrinsics%22-instructions-(en))
