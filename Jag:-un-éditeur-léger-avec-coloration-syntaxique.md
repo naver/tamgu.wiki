@@ -84,12 +84,12 @@ Il y a une cible spécifique dans le Makefile : _make jag_ pour compiler une ver
    	- %n représente un espace insécable
    	- ~ négation
    	- \x caractère d'échappement
-   	- j'ai ajouté un code de caractères sur 3 chiffres exactement
+        - \ddd	code de caractère sur 3 entiers.	
    	- \xFFFF code de caractère de 4 hexas exactement
    	- {a-z} entre a et z inclus
    	- [a-z] séquence de caractères
-   	- l'expression doit commencer au début de la chaîne de caractères
-   	- l'expression doit correspondre jusqu'à la fin de la chaîne de caractères
+   	- ^ l'expression doit commencer au début de la chaîne de caractères
+   	- $ l'expression doit correspondre jusqu'à la fin de la chaîne de caractères
 
    Exemples :
    	- dog%c correspond au dog ou dogg
