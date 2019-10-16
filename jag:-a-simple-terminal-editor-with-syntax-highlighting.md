@@ -1,5 +1,7 @@
 # jag editor
 
+[Version française](https://github.com/naver/tamgu/wiki/Jag:-un-éditeur-léger-avec-coloration-syntaxique)
+
 jag is a terminal editor that provides color syntax highlighting for programs in C++, Python and Tamgu.
 
 Note: jag has been implemented as a C++ _class_: __jag_editor__, which you can use in your own programs. 
