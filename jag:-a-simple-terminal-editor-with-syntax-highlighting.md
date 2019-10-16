@@ -82,7 +82,7 @@ There is a specific target in the Makefile: _make jag_ to compile a version for 
    	- %?		stand for the character “?” itself
    	- %%		stand for the character “%” itself
    	- %s		stand for any space character include the non-breaking space
-   	- %r		stand a carriage return
+   	- %r		stand for a carriage return
    	- %n		stand for a non-breaking space
    	- ~		negation
    	- \x		escape character
