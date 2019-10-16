@@ -88,8 +88,9 @@ There is a specific target in the Makefile: _make jag_ to compile a version for 
    	- \x		escape character
    	- \ddd		character code across 3 digits exactly
    	- \xFFFF	character code across 4 hexas exactly
+   	- {...}		disjunction of characters
+   	- [...]		sequence of characters
    	- {a-z}		between a and z included
-   	- [a-z]		sequence of characters
    	- ^		the expression should start at the beginning of the string
    	- $		the expression should match up to the end of the string
 
