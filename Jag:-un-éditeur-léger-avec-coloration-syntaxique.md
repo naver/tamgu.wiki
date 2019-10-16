@@ -72,8 +72,8 @@ Il y a une cible spécifique dans le Makefile : _make jag_ pour compiler une ver
    		- q : quitter
 
    Expressions régulières pour la 'recherche'.
-   	- d représente n'importe quel chiffre
-   	- x représente un chiffre hexadécimal (abcdef0123456789ABCDEF)
+   	- %d représente n'importe quel chiffre
+   	- %x représente un chiffre hexadécimal (abcdef0123456789ABCDEF)
    	- %p représente n'importe quelle ponctuation
    	- %c représente toute lettre minuscule
    	- %C représente n'importe quelle lettre majuscule
