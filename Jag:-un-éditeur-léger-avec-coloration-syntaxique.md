@@ -94,7 +94,7 @@ Il y a une cible spécifique dans le Makefile : _make jag_ pour compiler une ver
    	- $ l'expression doit correspondre jusqu'à la fin de la chaîne de caractères
 
    Exemples :
-   	- dog%c correspond à dog ou dogg
+   	- dog%c correspond à dogs ou dogg
    	- m%d correspond à m0, m1,...,m9
    	- {%dab} correspond à 1, a, 2, b
    	- {%dab}+ correspond à 1111a, a22a90ab
