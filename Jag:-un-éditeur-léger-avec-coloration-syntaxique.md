@@ -88,8 +88,9 @@ Il y a une cible spécifique dans le Makefile : _make jag_ pour compiler une ver
    	- \x caractère d'échappement
         - \ddd	code de caractère sur 3 entiers.	
    	- \xFFFF code de caractère de 4 hexas exactement
+   	- {...}	 disjonction de caractères
+   	- [...]	 séquence de caractères
    	- {a-z} entre a et z inclus
-   	- [a-z] séquence de caractères
    	- ^ l'expression doit commencer au début de la chaîne de caractères
    	- $ l'expression doit correspondre jusqu'à la fin de la chaîne de caractères
 
