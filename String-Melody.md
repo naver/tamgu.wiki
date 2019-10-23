@@ -213,7 +213,7 @@ if (r"%d+" in s) ... //Are there any numbers in the chain?
 if (p"\w+day" in s) ... //Do we have a week name in s?
 ```
 
-This operator can also use a chain vector in conjunction with a svector.
+This operator can also use a string vector: svector as recipient of the "in"
 
 ```C++
 svector vs;
@@ -231,7 +231,7 @@ vs = p"\w+day" in s; //we search ALL week names in s
 // vs contains ["Wesdenesday", "Saturday"]
 
 ```
-If we replace "svector" with "ivector", we will get all the _positions_ of the sub-chains in s.
+If we replace "svector" with "ivector" (vector of integers), we will get all the _positions_ of the sub-chains in s.
 
 ```C++
 ivector iv;
