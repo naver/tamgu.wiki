@@ -32,7 +32,7 @@ So will UTF32 finally provide us with the solution? Unfortunately not, this emoj
 ```
 
 This explains why it takes 8 UTF8 characters and 4 UTF16 characters to represent a single character on the screen.
-We say to ourselves, okay, all this is very complicated, but fortunately most programming languages take it into account.
+We say to ourselves, okay, all this is very complicated, but fortunately most programming languages take it into account. _right ?_
 
 Let's take the following example in Python:
 ```
@@ -40,7 +40,7 @@ u="👌🏾"
 l = len(u) 
 ```
 
-Unfortunately, "l" is 2... And on the screen, you only see one character... A wonderful source of incomprehensible bugs. Python does not understand that "🏾" is a complement to "👌".
+Unfortunately, "l" is 2... And on the screen, you only see one character... A potentially wonderful source of incomprehensible bugs. Python does not understand that "🏾" is a complement to "👌".
 
 ## Tamgu is here
 
@@ -77,7 +77,7 @@ UTF32:[128076,127998] (Unix)
 
 ## Indexes
 
-Tamgu has remained faithful to the majority of programming languages in this world by using"[]" to access the characters in a string. As you will see in the following descriptions, we have taken the liberty of innovating a little.
+Tamgu has remained faithful to the majority of programming languages in this world by using"[]" to access the characters in a string. As you will see in the next descriptions, we have taken the liberty of innovating a little.
 
 ```C++
 string s = "👌🏾: This is an example.";
@@ -168,8 +168,8 @@ _tregs_ are regular expressions specific to Tamgu, compiled in the form of finit
 %?: the character'?'' itself
 %%: the'%' character itself
 \xFFFFFF: Unicode code in hexadecimal
-{... }: character disjunction
-...]: character sequence in a disjunction
+{...}: character disjunction (no space in between since these will be interpreted as actual characters)
+[...]: character sequence in a disjunction
 +,* : Kleine's operators
 ~: the negation
 ```
