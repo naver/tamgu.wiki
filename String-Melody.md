@@ -175,7 +175,7 @@ _tregs_ are regular expressions specific to Tamgu, compiled in the form of finit
 ```
 
 ```C++
-string s = "Yooo:10 Wesdenesday, 20 Saturday."
+string s = "Yooo:10 Wesdenesday, 20 Saturday.";
 
 s[r"%d+"] will return 10
 s[-r"%d+"] will return 20
@@ -188,13 +188,13 @@ s[-p'\w+day']. Will return "Saturday"
 Tamgu, unlike Python, considers strings to be "modifiable". It goes further than that. Not only is it possible to modify a character in a string, but this string can also be modified via multiple indexes.
 
 ```C++
-string s = "👌🏾: This is an example."
+string s = "👌🏾: This is an example.";
 
 s["T": "x"] = "000";
 //Now "s" contains: 👌🏾: 000 example.
 
 //You can also use regular expressions
-s = "👌🏾: This is an example."
+s = "👌🏾: This is an example.";
 s[r"%C%a+"] = "Ceci"; //can match "This"
 
 //Now "s" contains: 👌🏾: Ceci is an example.
@@ -218,11 +218,11 @@ This operator can also use a string vector: svector as recipient of the "in"
 ```C++
 svector vs;
 
-string s = "👌🏾: This is an example."
+string s = "👌🏾: This is an example.";
 vs = "is" in s; //we look for the position of all the "is" in s
 //vs contains ["is","is"], not very informative but possible
 
-string s = "Yooo:10 Wesdenesday, 20 Saturday."
+string s = "Yooo:10 Wesdenesday, 20 Saturday.";
 
 vs = r"%d+" in s; //we look for ALL the numbers in s
 // vs contains ["10", "20"]
@@ -231,11 +231,11 @@ vs = p"\w+day" in s; //we search ALL week names in s
 // vs contains ["Wesdenesday", "Saturday"]
 
 ```
-If we replace "svector" with "ivector" (vector of integers), we will get all the _positions_ of the sub-chains in s.
+If we replace "svector" with "ivector" (vector of integers), we will get all the _positions_ of the substrings in s.
 
 ```C++
 ivector iv;
-string s = "👌🏾: This is an example."
+string s = "👌🏾: This is an example.";
 iv = "is" in s; //we look for the position of all "is" in s
 //iv contains[5,8]
 
@@ -245,6 +245,6 @@ iv = r"%d+" in s; //we look for ALL the numbers in s
 //iv contains[5,7,21,23]
 
 iv = p"\w+day" in s; //we search ALL week names in s
-//iv contains[8,19,24,24,32]
+//iv contains[8,19,24,32]
 ```
 In the last two cases, if a regular expression is used, iv contains the beginning and end of each substrings.
