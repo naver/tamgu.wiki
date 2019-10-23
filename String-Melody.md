@@ -6,9 +6,9 @@ I might as well reveal this terrible secret before we start this article. Tamgu'
 
 ## Unicode
 
-If today, most people agree on Unicode, the fact remains that Unicode can take many disturbing forms. Most web pages are encoded in UTF8, while Windows prefers UTF16. As for Linux or Mac OS, they have chosen UTF32. 
+If today, most people agree on Unicode, the fact remains that Unicode can take many disturbing forms. Most web pages are encoded in UTF8, while Windows prefers UTF16, Linux and Mac OS root for UTF32. 
 
-So the C++ type "std::wstring" is 16 bits on Windows and 32 bits on linux... For a standard type, this makes a lot of difference.
+So the C++ type "std::wstring" is 16 bits on Windows and 32 bits on linux... For a standard type, this makes a lot of _sense_.
 
 The result is quite frustrating: calculating the size of a string can be very complicated. 
 
