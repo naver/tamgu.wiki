@@ -17,3 +17,4 @@
 ### [4.1. Fast replacement in strings](https://github.com/naver/tamgu/wiki/4.1-Fast-replacement-in-strings(en))
 ### [4.2 String Melody](https://github.com/naver/tamgu/wiki/4.2-String-Melody)
 ## [5. The very horrific story of the reference counter](https://github.com/naver/tamgu/wiki/5.-The-very-horrific-story-of-the-reference-counter)
+## [6. Annotation Rules](https://github.com/naver/tamgu/wiki/6.-Annotation-Rules)
