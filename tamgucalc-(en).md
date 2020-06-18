@@ -1,5 +1,7 @@
 # A spreadsheet in character mode with Lisp formulas: TAMGUCALC
 
+[Version française)(https://github.com/naver/tamgu/wiki/tamgucalc-(en))
+
 This extremely lightweight spreadsheet launches instantly into your terminal. It allows you to enter numbers, define labels, and most importantly, to enter numerical formulas in Lisp. You can then save your spreadsheets with their formulas in a CSV file. You can also export your worksheets, keeping only the raw data.
 
 The code is less than 700 lines long and is entirely modifiable at your convenience, if you want to add your own options.
