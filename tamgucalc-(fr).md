@@ -53,7 +53,7 @@ Notez que lorsque vous définissez un domaine qui comprend plusieurs lignes et c
 
 ## Formules
 
-Les formules dans tamgucalc doivent être écrite dans le Lisp défini pour Tamgu (voir la documentation). Vous pouvez définir des lambdas fonctions, des fonctions (defun) ou simplement utiliser les opérateurs de base.
+Les formules dans tamgucalc doivent être écrite dans le Lisp défini pour Tamgu ([voir la documentation](https://github.com/naver/tamgu/blob/master/docs/tamgu.pdf)). Vous pouvez définir des lambdas fonctions, des fonctions (defun) ou simplement utiliser les opérateurs de base.
 
 **Important** Par défaut, toutes les valeurs numériques sont des "double" au sens C (type 'float' pour tamgu).
 
