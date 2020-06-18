@@ -33,9 +33,9 @@ Pour choisir un domaine de cellules, il vous faut d'abord choisir une première 
 
 Le choix d'une cellule apparaît sous la forme suivant:
 
-mat[i:j]: une seule cellule aux positions i,j.
-mat[:c][a:b]: 'c' est le numéro de colonne, 'a,b' sont les lignes de 'a' à 'b' sur la colonne 'c'.
-mat[l:][a:b]: 'l' est le numéro de ligne, 'a,b' sont les colonnes de 'a' à 'b' sur la ligne 'l'.
+* mat[i:j]: une seule cellule aux positions i,j.
+* mat[:c][a:b]: 'c' est le numéro de colonne, 'a,b' sont les lignes de 'a' à 'b' sur la colonne 'c'.
+* mat[l:][a:b]: 'l' est le numéro de ligne, 'a,b' sont les colonnes de 'a' à 'b' sur la ligne 'l'.
 
 Notez, l'utilisation de "l:" et ":c" pour identifier lignes et colonnes.
 
