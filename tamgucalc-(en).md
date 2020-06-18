@@ -6,11 +6,11 @@ The code is less than 700 lines long and is entirely modifiable at your convenie
 
 ## Initialization
 
-By default, the sheet uses the dimensions of your terminal to define the number of rows and columns.
+By default, tamgucalc uses the dimensions of your terminal to define the number of rows and columns.
 
 ### Column size
 
-The columns have a default size of 10 characters. To change this size, you will have to modify the "columnsize" variable in the code. Note that your spreadsheets save this size as well as the number of rows and columns.
+The columns have a default size of 10 characters. To change this size, you will have to modify the "columnsize" variable in the code. Note that your spreadsheets save this size as well as the number of rows and columns in its file.
 
 ## Enter a value
 
@@ -52,7 +52,7 @@ Note that when you define a domain that includes several rows and columns, tamgu
 
 ## Formulas
 
-Formulas in tamgucalc must be written in the Lisp defined for Tamgu [see documentation](https://github.com/naver/tamgu/blob/master/docs/tamgu.pdf). You can define lambdas functions, functions (defun) or simply use the basic operators.
+Formulas in tamgucalc must be written in the Lisp defined for Tamgu [(see documentation)](https://github.com/naver/tamgu/blob/master/docs/tamgu.pdf). You can define lambdas functions, functions (defun) or simply use the basic operators.
 
 * By default, all numerical values are "double" in the C direction (float type for tamgu).
 
@@ -64,7 +64,7 @@ You can also use: "sum" and "product". Note that "+" is used for atomic values a
 
 The set of Lisp methods defined in Tamgu is also available, as well as the methods available for lists, such as "size" for example.
 
-Lisp
+```Lisp
 # addition
 (+ mat[6:1] mat[7:1] mat[10:1] ) 
 
@@ -86,7 +86,7 @@ Lisp
 
 You can also define lambda functions in your cells and perform any calculation you want including recursions. 
 
-Lisp
+```Lisp
 
 # A simple function to calculate the average of a list
 ((lambda (x) (/ (sum x) (size x))) mat[1:][1:10])
@@ -114,7 +114,7 @@ When you define a function with "defun" in a cell such as:
 The cell then takes the name of this function. You can now use it in your sheet as a new operator:
 
 ```Lisp
-(avg mat[:1] [1:8]) 
+(avg mat[:1][1:8]) 
  ```
 
 
