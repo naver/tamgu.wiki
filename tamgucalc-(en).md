@@ -30,7 +30,7 @@ When you type a formula, you can use the arrows to select the cells that go into
 
 ### Selecting a cell range
 
-To choose a cell range, you must first choose a first cell, then type ".." (two points) and then choose a second cell. tamgucalc then replaces your selection automatically with the following rules:
+To choose a cell range, you must first choose a first cell, then type ".." (two points) and then choose a second cell. tamgucalc then replaces your selection *automatically* with the following rules:
 
 The choice of a cell appears in the following form:
 
