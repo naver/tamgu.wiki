@@ -83,6 +83,8 @@ L'ensemble des méthodes Lisp définie dans Tamgu (voir la documentation) est d'
 # Appliquer une modification sur une liste et faire la somme
 (sum (_map '(* 2) mat[:1][6:10])) 
 
+# Tester une valeur
+(if (>= mat[8:2] 60) 20 0)
 ```
 
 ### Lambdas
