@@ -139,7 +139,7 @@ You can find "tamgucalc" at: [tamgucalc.tmg](https://github.com/naver/tamgu/blob
 To run "tamgucalc" you must also get the "tamgu" interpreter, precompiled versions of which are available at: 
 
 * **Mac OS**: [Version for macos](https://github.com/naver/tamgu/releases/tag/tamgu.macos)
-* **Linux**: [Versions for linux:fedora, ubuntu, centos](https://github.com/naver/tamgu/releases/tag/tamgu.linux)
+* **Linux**: [Versions for linux: fedora, ubuntu, centos](https://github.com/naver/tamgu/releases/tag/tamgu.linux)
 
 
 To launch tamgucalc: *tamgu tamgucalc.tmg (file)*
