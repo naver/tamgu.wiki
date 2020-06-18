@@ -124,11 +124,11 @@ La cellule prend alors le nom de cette fonction. Vous pouvez désormais l'utilis
 
 tamgucalc offre quelques options:
 
-Controle+s : sauvegarde la feuille de calcul
-Controle+w: permet de modifier le nom du fichier courant
-Controle+d: permet de sauvegarder les données brutes
-Controle+r: permet de modifier le nombre de lignes et de colonnes
-Controle+q: permet de sortir
+* Controle+s : sauvegarde la feuille de calcul
+* Controle+w: permet de modifier le nom du fichier courant
+* Controle+d: permet de sauvegarder les données brutes
+* Controle+r: permet de modifier le nombre de lignes et de colonnes
+* Controle+q: permet de sortir
 
 
 
