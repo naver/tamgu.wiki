@@ -1,4 +1,4 @@
-# A spreadsheet in character mode with Lisp formulas: TAMGUCALC
+# A Spreadsheet in Character Mode With Lisp formulas: TAMGUCALC
 
 [Version française)(https://github.com/naver/tamgu/wiki/tamgucalc-(en))
 
