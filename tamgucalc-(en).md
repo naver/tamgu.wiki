@@ -104,7 +104,7 @@ You can also define lambda functions in your cells and perform any calculation y
          (+ 
             (* 2 (car x)) 
             (self (cdr (cdr x)))) 
-  mat[:1] [6:10])
+  mat[:1][6:10])
 
 ```
 
