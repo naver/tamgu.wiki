@@ -134,12 +134,12 @@ tamgucalc offre quelques options:
 
 # Installer tamgucalc
 
-Vous pouvez trouver "tamgucalc" à: [tamgucalc](https://github.com/naver/tamgu/blob/master/examples/miscelleaneous/tamgucalc.tmg)
+Vous pouvez trouver "tamgucalc" à: [tamgucalc.tmg](https://github.com/naver/tamgu/blob/master/examples/miscelleaneous/tamgucalc.tmg)
 
-Pour exécuter "tamgucalc" vous devez aussi vous procurer l'interpréteur "tamgu" dont des versions précomptées sont disponibles à: 
+Pour exécuter "tamgucalc" vous devez aussi vous procurer l'interpréteur "tamgu" dont des versions précompilées sont disponibles à: 
 
-**Mac OS**: [Version for macos](https://github.com/naver/tamgu/releases/tag/tamgu.macos)
-**Linux**: [Versions for linux:fedora, ubuntu, centos](https://github.com/naver/tamgu/releases/tag/tamgu.linux)
+* **Mac OS**: [Version for macos](https://github.com/naver/tamgu/releases/tag/tamgu.macos)
+* **Linux**: [Versions for linux:fedora, ubuntu, centos](https://github.com/naver/tamgu/releases/tag/tamgu.linux)
 
 
 Pour lancer tamgucalc: *tamgu tamgucalc.tmg (fichier)*
