@@ -82,6 +82,9 @@ The set of Lisp methods defined in Tamgu is also available, as well as the metho
 # Apply a change to a list and add it up #
 (sum (_map '(* 2) mat[:1][6:10])) 
 
+# To test a cell content
+(if (>= mat[8:2] 60) 20 0)
+
 ```
 
 ### Lambdas
