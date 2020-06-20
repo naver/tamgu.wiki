@@ -122,16 +122,17 @@ La cellule prend alors le nom de cette fonction. Vous pouvez désormais l'utilis
 (avg mat[:1][1:8])) 
  ```
 
-**Important**: 
+**Important**: Des fonctions peuvent également être définies directement dans le code du tamgucalc et ensuite utilisées dans vos feuilles. Notez que si vous avez l'intention de partager vos feuilles, vous devrez également partager ces fonctions. Voir les fonctions : *put* et *average* à titre d'exemple.
 
 ## Commandes de base
 
 tamgucalc offre quelques options:
 
+* Controle+g: sauter à une cellule: écrire l,c. 
 * Controle+s: sauvegarde
 * Controle+w: sauvegarde sous 
 * Controle+d: sauvegarde les données brutes
-* Controle+r: permet de modifier le nombre de lignes et de colonnes
+* Controle+r: permet de modifier le nombre de lignes et de colonnes affichés à l'écran: écrire l:c
 * Controle+q: permet de sortir
 
 
