@@ -122,7 +122,7 @@ La cellule prend alors le nom de cette fonction. Vous pouvez désormais l'utilis
 (avg mat[:1][1:8])) 
  ```
 
-**Attention**: Une fonction ne peut être définie qu'une fois. Lorsqu'une fonction a été enregistrée, elle ne pourra plus être modifiée. Pour prendre en compte la modification d'une fonction, il faut sauvegarder votre feuille de calcul, sortir de l'interpréteur et le relancer. Il vaut mieux dans un premier temps écrire cette fonction sous la forme d'une lambda avant de la rendre définitive sous la forme d'une fonction.
+**Important**: 
 
 ## Commandes de base
 
