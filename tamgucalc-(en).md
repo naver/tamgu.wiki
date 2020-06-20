@@ -122,17 +122,19 @@ The cell then takes the name of this function. You can now use it in your sheet 
 (avg mat[:1][1:8]) 
  ```
 
+**IMPORTANT** Functions can also be defined in the code of tamgucalc directly and then used in your sheets. Note that if you intend to share your sheets, you will need to share these functions as well.
+See the functions: *put* and *average* as examples.
 
-**Warning**: A function can only be defined once. Once a function has been compiled, it cannot be changed. To take into account the modification of a function, you must save your spreadsheet, exit the interpreter and restart it. It is better to write this function first as a lambda before making it final as a function.
 
 ## Basic commands
 
 tamgucalc offers some options:
 
+* Control+g: goto a cell. Separate row from column with a ",": r,c
 * Control+s: Save
 * Control+w: Save as 
 * Control+d: Save raw data.
-* Control+r: allows you to change the number of rows and columns.
+* Control+r: allows you to change the number of rows and columns displayed on screen (r:c)
 * Control+q: Quit
 
 # Install tamgucalc
