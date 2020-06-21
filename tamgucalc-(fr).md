@@ -122,7 +122,31 @@ La cellule prend alors le nom de cette fonction. Vous pouvez désormais l'utilis
 (avg mat[:1][1:8])) 
  ```
 
-**Important**: Des fonctions peuvent également être définies directement dans le code du tamgucalc et ensuite utilisées dans vos feuilles. Notez que si vous avez l'intention de partager vos feuilles, vous devrez également partager ces fonctions. Voir les fonctions : *put* et *average* à titre d'exemple.
+## Fonctions supplémentaires
+
+Des fonctions peuvent également être définies directement dans le code du tamgucalc et ensuite utilisées dans vos feuilles. Notez que si vous avez l'intention de partager vos feuilles, vous devrez également partager ces fonctions. Un certain nombre ont déjà été rajoutées à titre d'exemple:
+
+### (average selection)
+
+*average* calcule la moyenne d'une sélection: (average mat[:1][1:10])
+
+### (fillcolumn sélection cell_i cell_j)
+
+*fillcolumn* remplit la colonne commençant à cell_i, cell_j avec le contenu de la *sélection*.
+
+(fillcolumn (sort mat[:1][1:10] false) 1 2) remplit la colonne 2, depuis la ligne 1 avec les données triées de la sélection.
+
+### (fillrow sélection cell_i cell_j)
+
+*fillrow* remplit la ligne commençant à cell_i, cell_j avec le contenu de la *sélection*.
+
+(fillrow (sort mat[:1][1:10] false) 1 2) remplit la ligne 1, depuis la colonne 2 avec les données triées de la sélection.
+
+### (upto sélection val)
+
+*upto* extrait la sous-liste dans sélection jusqu'à la valeur *val*.
+
+(fillcolumn (sort (upto mat[:1][10:] 0) false) 1 2): remplit la colonne 2 avec la liste de valeur dans la colonne 1 jusqu'au premier 0.
 
 ## Commandes de base
 
