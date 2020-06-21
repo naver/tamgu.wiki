@@ -122,8 +122,31 @@ The cell then takes the name of this function. You can now use it in your sheet 
 (avg mat[:1][1:8]) 
  ```
 
-**IMPORTANT** Functions can also be defined in the code of tamgucalc directly and then used in your sheets. Note that if you intend to share your sheets, you will need to share these functions as well.
-See the functions: *put* and *average* as examples.
+## Additional functions
+
+Functions can also be defined directly in tamgucalc code and then used in your sheets. Note that if you want to share your leaves, you will need to share these functions as well. A number of them has already been added as examples:
+
+### (average selection)
+
+*average* calculates the average of a selection: (average mat[:1][1:10])
+
+### (fillcolumn selection cell_i cell_j)
+
+*fillcolumn* fills the column starting at cell_i, cell_j with the contents of *selection*.
+
+(fillcolumn (spell mat[:1][1:10] false) 1 2) fills column 2, starting from row 1 with the sorted data of the selection.
+
+### (fillrow selection cell_i cell_j)
+
+*fillrow* fills the line starting at cell_i, cell_j with the contents of the *selection*.
+
+(fillrow (sort mat[:1][1:10] false) 1 2) fills row 1, from column 2 with the sorted data of the selection.
+
+### (upto selection val)
+
+*upto* retrieves the sub-list in selection up to the value *val*.
+
+(fillcolumn (sort (upto mat[:1][10:] 0) false) 1 2): fills column 2 with the list of values in column 1 up to the first 0.
 
 
 ## Basic commands
