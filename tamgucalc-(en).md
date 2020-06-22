@@ -6,7 +6,7 @@ This extremely lightweight spreadsheet launches instantly into your terminal. It
 
 The code is less than 1000 lines long and is entirely modifiable at your convenience, if you want to add your own options.
 
-This new versions adds new basic functions (see below) to make your spreadsheet even more powerful.
+The improved version adds new basic functions (see below) to make your spreadsheet even more powerful.
 
 ## Initialization
 
