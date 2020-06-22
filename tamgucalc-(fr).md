@@ -80,11 +80,16 @@ L'ensemble des méthodes Lisp définie dans Tamgu (voir la documentation) est d'
 # Vous pouvez encapsuler vos formules
 (* 2 (+ mat[6:1] mat[7:1] mat[10:1]))
 
+# Tester une valeur
+(if (>= mat[8:2] 60) 20 0)
+
 # Appliquer une modification sur une liste et faire la somme
 (sum (_map '(* 2) mat[:1][6:10])) 
 
-# Tester une valeur
-(if (>= mat[8:2] 60) 20 0)
+# Filter les valeurs sur lesquelles appliquer notre somme
+(sum (_filter '(> 20) mat[:1][6:10])) 
+
+
 ```
 
 ### Lambdas
