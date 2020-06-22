@@ -148,7 +148,7 @@ Functions can also be defined directly in tamgucalc code and then used in your s
 
 (fillcolumn (sort (upto mat[:1][10:] 0) false) 1 2): fills column 2 with the list of values in column 1 up to the first 0. 
 
-**Note** the use of *mat[:1][10:]* to extract the full column.
+**Note** the use of *mat[:1][10:]* to extract the full column from cell 10,1.
 
 
 ## Basic commands
