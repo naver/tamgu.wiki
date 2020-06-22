@@ -146,12 +146,13 @@ Des fonctions peuvent également être définies directement dans le code du tam
 
 *upto* extrait la sous-liste dans sélection jusqu'à la valeur *val*.
 
-(fillcolumn (sort (upto mat[:1][10:] 0) false) 1 2): remplit la colonne 2 avec la liste de valeur dans la colonne 1 jusqu'au premier 0.
+(fillcolumn (sort (upto mat[:1][10:] 0) false) 1 2): remplit la colonne 2 avec la liste de valeur dans la colonne 1 jusqu'au premier 0. Notez l'utilisation de *mat[:1][10:]* pour extraire une colonne complète.
 
 ## Commandes de base
 
 tamgucalc offre quelques options:
 
+* Controle+e: Editer une formule.
 * Controle+g: sauter à une cellule: écrire l,c. 
 * Controle+s: sauvegarde
 * Controle+w: sauvegarde sous 
