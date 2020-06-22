@@ -86,7 +86,7 @@ L'ensemble des méthodes Lisp définie dans Tamgu (voir la documentation) est d'
 # Appliquer une modification sur une liste et faire la somme
 (sum (_map '(* 2) mat[:1][6:10])) 
 
-# Filter les valeurs sur lesquelles appliquer notre somme
+# Filtrer les valeurs sur lesquelles appliquer notre somme
 (sum (_filter '(> 20) mat[:1][6:10])) 
 
 
