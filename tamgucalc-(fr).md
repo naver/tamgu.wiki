@@ -4,7 +4,7 @@
 
 Ce tableur, extrêmement léger, se lance instantanément dans votre terminal. Il vous permet de saisir des nombres, de définir des labels mais surtout de rentrer des formules numériques en Lisp. Vous pouvez ensuite sauvegarder vos feuilles de calcul avec leurs formules dans un fichier CSV. Vous pouvez aussi exporter vos feuilles en ne conservant que les données brutes.
 
-Le code fait moins de 700 lignes et est entièrement modifiable à votre convenance, si vous désirez rajouter vos propres options.
+Le code fait moins de 1000 lignes et est entièrement modifiable à votre convenance, si vous désirez rajouter vos propres options.
 
 ## Initialisation
 
