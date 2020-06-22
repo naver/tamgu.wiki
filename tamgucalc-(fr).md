@@ -148,7 +148,7 @@ Des fonctions peuvent également être définies directement dans le code du tam
 
 (fillcolumn (sort (upto mat[:1][10:] 0) false) 1 2): remplit la colonne 2 avec la liste de valeur dans la colonne 1 jusqu'au premier 0.
 
-**Notez** l'utilisation de *mat[:1][10:]* pour extraire une colonne complète.
+**Notez** l'utilisation de *mat[:1][10:]* pour extraire une colonne complète à partir de la cellule 1,10.
 
 ## Commandes de base
 
