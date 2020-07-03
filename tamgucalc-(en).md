@@ -16,6 +16,8 @@ By default, tamgucalc uses the dimensions of your terminal to define the number 
 
 To enter a value, simply position the cursor on a cell with the arrows and enter your value. You can then move to the next cell with the arrows or press the "enter" key. A cell can contain numbers, formulas or labels.
 
+You can also use the mouse to position the cursor on a particular cell or to select a group of cells.
+
 ## Enter a Lisp formula
 
 To enter a formula, simply position on a cell and type: '('. When your formula is complete, the system checks that the parentheses balance and displays the message: "Ready to compute". 
@@ -39,8 +41,6 @@ The choice of a cell appears in the following form:
 * mat[r:][a:b]: 'r' is the row number, 'a,b' are the columns from 'a' to 'b' in row 'r'.
 
 Note, the use of "r:" and ":c" to identify rows and columns.
-
-**Important**: Column and row selections are translated as Tamgu vectors, which explains that in formulas that translate your selections, 'b' will always be "selection + 1".
 
 ### Multiple rows and columns
 
@@ -159,13 +159,17 @@ tamgucalc offers some options:
 
 * Control+b: Black Mode (fom black background terminals) also -b on the commande line
 * Control+i: Display/Hide indexes also -i on the command line
-* Control-n: Display/Hide messages also -n on the command line
+* Control+n: Display/Hide messages also -n on the command line
 * Control+e: edit a formula
+* Control+d: delete cells
+* Control+k: copy a group of cells
+* Control+x: move a group of cells
 * Control+g: goto a cell. Separate row from column with a ",": r,c
 * Control+s: Save
 * Control+w: Save as 
-* Control+d: Save raw data.
+* Control+f: Save raw data.
 * Control+r: allows you to change the number of rows and columns displayed on screen (r:c)
+* Control+t: allows you to change the width of a column
 * Control+q: Quit
 
 # Install tamgucalc
