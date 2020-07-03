@@ -166,6 +166,7 @@ tamgucalc offre quelques options:
 * Contrôle+w : sauvegarde sous 
 * Contrôle+f : sauvegarde les données brutes
 * Contrôle+r : permet de modifier le nombre de lignes et de colonnes affichés à l'écran: écrire l:c
+* Contrôle+t : permet de modifier la taille d'une colonne
 * Contrôle+q : permet de sortir
 
 
