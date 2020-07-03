@@ -44,7 +44,7 @@ Note, the use of "r:" and ":c" to identify rows and columns.
 
 ### Multiple rows and columns
 
-Note that when you define a domain that includes several rows and columns, tamgucalc introduces an "&&&" operator to merge all the selected rows into a single data vector. In this way, your selection becomes a single element.
+Note that when you define a range that includes several rows and columns, tamgucalc introduces an "&&&" operator to merge all the selected rows into a single data vector. In this way, your selection becomes a single element.
 
 #### Example:
 
