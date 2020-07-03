@@ -10,7 +10,7 @@ The improved version adds new basic functions (see below) to make your spreadshe
 
 ## Initialization
 
-By default, tamgucalc uses the dimensions of your terminal to define the number of rows and columns.
+By default, the spreadsheet uses the dimensions of your terminal to define the number of rows and columns. The size of a column is 10 by default. All of these dimensions can be changed within the spreadsheet. Note that when you change these dimensions, they are saved in your worksheet.
 
 ## Enter a value
 
