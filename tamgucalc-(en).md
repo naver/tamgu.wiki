@@ -12,10 +12,6 @@ The improved version adds new basic functions (see below) to make your spreadshe
 
 By default, tamgucalc uses the dimensions of your terminal to define the number of rows and columns.
 
-### Column size
-
-The columns have a default size of 10 characters. To change this size, you will have to modify the "columnsize" variable in the code. Note that your spreadsheets save this size as well as the number of rows and columns in its file.
-
 ## Enter a value
 
 To enter a value, simply position the cursor on a cell with the arrows and enter your value. You can then move to the next cell with the arrows or press the "enter" key. A cell can contain numbers, formulas or labels.
@@ -31,6 +27,8 @@ To enter a formula, simply position on a cell and type: '('. When your formula i
 When you type a formula, you can use the arrows to select the cells that go into your formula. When you have selected a cell, press "enter" to save it in your formula. 
 
 ### Selecting a cell range
+
+You can use the mouse to select a range of cells or use the keyboard.
 
 To choose a cell range, you must first choose a first cell, then type ".." (two points) and then choose a second cell. tamgucalc then replaces your selection *automatically* with the following rules:
 
@@ -159,6 +157,9 @@ Functions can also be defined directly in tamgucalc code and then used in your s
 
 tamgucalc offers some options:
 
+* Control+b: Black Mode (fom black background terminals) also -b on the commande line
+* Control+i: Display/Hide indexes also -i on the command line
+* Control-n: Display/Hide messages also -n on the command line
 * Control+e: edit a formula
 * Control+g: goto a cell. Separate row from column with a ",": r,c
 * Control+s: Save
@@ -171,6 +172,9 @@ tamgucalc offers some options:
 
 You can find "tamgucalc" at: [tamgucalc.tmg](https://github.com/naver/tamgu/blob/master/examples/miscelleaneous/tamgucalc.tmg)
 
+A more **advanced version** with mouse control is available here: [tamgucalc_mc.tmg](https://github.com/naver/tamgu/blob/master/examples/miscelleaneous/tamgucalc_mc.tmg)
+
+
 To run "tamgucalc" you must also get the "tamgu" interpreter, precompiled versions of which are available at: 
 
 * **Mac OS**: [Version for macos](https://github.com/naver/tamgu/releases/tag/tamgu.macos)
@@ -178,5 +182,6 @@ To run "tamgucalc" you must also get the "tamgu" interpreter, precompiled versio
 
 
 To launch tamgucalc: *tamgu tamgucalc.tmg (file)*
+
 
 Note that *file* is optional...
