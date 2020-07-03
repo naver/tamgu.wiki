@@ -124,6 +124,17 @@ The cell then takes the name of this function. You can now use it in your sheet 
 (avg mat[:1][1:8]) 
  ```
 
+## Regular Formulas
+
+It is also possible to enter regular formulas by starting your definition with an "=" and ending with a ";".
+
+```C++
+= mat[1:2] + mat[2:4] - ln(mat[3:4];
+```
+
+## Complex Values
+
+Some values are available such as: pi, _phi, _tau and _e. You can use them directly in your code. Note that when you type one of these values in a formula, they are replaced by their Greek name.
 ## Additional functions
 
 Functions can also be defined directly in tamgucalc code and then used in your sheets. Note that if you want to share your leaves, you will need to share these functions as well. A number of them has already been added as examples:
