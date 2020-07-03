@@ -147,21 +147,27 @@ Functions can also be defined directly in tamgucalc code and then used in your s
 
 *fillcolumn* fills the column starting at cell_i, cell_j with the contents of *selection*.
 
+```Lisp
 (fillcolumn (spell mat[:1][1:10] false) 1 2) fills column 2, starting from row 1 with the sorted data of the selection.
 (fillcolumn (cauchy_distribution 20 0 1) 1 3) fills column 3 with a Cauchy distribution (see chapter 37: Random for more)
 (fillcolumn (poisson_distribution 20  1) 1 4) fills column 4 with a Poisson distribution 
+```
 
 ### (fillrow selection cell_i cell_j)
 
 *fillrow* fills the line starting at cell_i, cell_j with the contents of the *selection*.
 
+```Lisp
 (fillrow (sort mat[:1][1:10] false) 1 2) fills row 1, from column 2 with the sorted data of the selection.
+```
 
 ### (upto selection val)
 
 *upto* retrieves the sub-list in selection up to the value *val*.
 
+```Lisp
 (fillcolumn (sort (upto mat[:1][10:] 0) false) 1 2): fills column 2 with the list of values in column 1 up to the first 0. 
+```
 
 **Note** the use of *mat[:1][10:]* to extract the full column from cell 10,1.
 
