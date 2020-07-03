@@ -16,7 +16,7 @@ By default, the spreadsheet uses the dimensions of your terminal to define the n
 
 To enter a value, simply position the cursor on a cell with the arrows and enter your value. You can then move to the next cell with the arrows or press the "enter" key. A cell can contain numbers, formulas or labels.
 
-You can also use the mouse to position the cursor on a particular cell or to select a group of cells.
+*You can also use the mouse to position the cursor on a particular cell or to select a group of cells.*
 
 ## Enter a Lisp formula
 
