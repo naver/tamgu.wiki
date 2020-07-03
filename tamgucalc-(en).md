@@ -148,6 +148,8 @@ Functions can also be defined directly in tamgucalc code and then used in your s
 *fillcolumn* fills the column starting at cell_i, cell_j with the contents of *selection*.
 
 (fillcolumn (spell mat[:1][1:10] false) 1 2) fills column 2, starting from row 1 with the sorted data of the selection.
+(fillcolumn (cauchy_distribution 20 0 1) 1 3) fills column 3 with a Cauchy distribution (see chapter 37: Random for more)
+(fillcolumn (poisson_distribution 20  1) 1 4) fills column 4 with a Poisson distribution 
 
 ### (fillrow selection cell_i cell_j)
 
