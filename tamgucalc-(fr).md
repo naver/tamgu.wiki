@@ -146,19 +146,28 @@ Des fonctions peuvent également être définies directement dans le code du tam
 
 *fillcolumn* remplit la colonne commençant à cell_i, cell_j avec le contenu de la *sélection*.
 
+```Lisp
 (fillcolumn (sort mat[:1][1:10] false) 1 2) remplit la colonne 2, depuis la ligne 1 avec les données triées de la sélection.
+(fillcolumn (cauchy_distribution 20 0 1) 1 3) remplit la colonne 3 avec une distribution de Cauchy (voir chapitre 37: Random)
+(fillcolumn (poisson_distribution 20  1) 1 4) remplit la colonne 4 avec une distribution de Poisson
+```
+
 
 ### (fillrow sélection cell_i cell_j)
 
 *fillrow* remplit la ligne commençant à cell_i, cell_j avec le contenu de la *sélection*.
 
+```Lisp
 (fillrow (sort mat[:1][1:10] false) 1 2) remplit la ligne 1, depuis la colonne 2 avec les données triées de la sélection.
+```
 
 ### (upto sélection val)
 
 *upto* extrait la sous-liste dans sélection jusqu'à la valeur *val*.
 
+```Lisp
 (fillcolumn (sort (upto mat[:1][10:] 0) false) 1 2): remplit la colonne 2 avec la liste de valeur dans la colonne 1 jusqu'au premier 0.
+```
 
 **Notez** l'utilisation de *mat[:1][10:]* pour extraire une colonne complète à partir de la cellule 1,10.
 
