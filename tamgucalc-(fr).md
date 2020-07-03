@@ -127,7 +127,7 @@ La cellule prend alors le nom de cette fonction. Vous pouvez désormais l'utilis
 Il est possible aussi de rentrer des formules traditionnelles (regular formulas) en commençant votre définition avec un "=" and en finissant avec un ";".
 
 ```C++
-= mat[1:2] + mat[2:4] - ln(mat[3:4];
+= mat[1:2] + mat[2:4] - ln(mat[3:4]);
 ```
 
 ## Valeurs Complexes
