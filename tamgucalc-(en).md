@@ -129,7 +129,7 @@ The cell then takes the name of this function. You can now use it in your sheet 
 It is also possible to enter regular formulas by starting your definition with an "=" and ending with a ";".
 
 ```C++
-= mat[1:2] + mat[2:4] - ln(mat[3:4];
+= mat[1:2] + mat[2:4] - ln(mat[3:4]);
 ```
 
 ## Complex Values
