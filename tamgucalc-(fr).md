@@ -10,11 +10,6 @@ Le code fait moins de 1000 lignes et est entièrement modifiable à votre conven
 
 Par défaut, la feuille utilise les dimensions de votre terminal pour définir le nombre de lignes et de colonnes.
 
-### Taille des colonnes
-
-Les colonnes ont par défaut une taille de 10 caractères. Pour changer cette taille, il vous faudra modifier la variable "columnsize" dans le code. Notez que vos feuilles de calcul sauvegardent cette taille ainsi que le nombre de lignes et de colonnes.
-
-
 ## Entrer une valeur
 
 Pour rentrer une valeur, il suffit de se positionner sur une cellule avec les flèches et d'entrer votre valeur. Vous pouvez alors passer à la cellule suivante avec les flèches ou appuyer sur la touche "entrée". Une cellule peut contenir des chiffres, des formules ou des labels.
@@ -159,19 +154,26 @@ Des fonctions peuvent également être définies directement dans le code du tam
 
 tamgucalc offre quelques options:
 
-* Controle+e: Editer une formule.
-* Controle+g: sauter à une cellule: écrire l,c. 
-* Controle+s: sauvegarde
-* Controle+w: sauvegarde sous 
-* Controle+d: sauvegarde les données brutes
-* Controle+r: permet de modifier le nombre de lignes et de colonnes affichés à l'écran: écrire l:c
-* Controle+q: permet de sortir
+* Contrôle+b : Mode noir (pour les terminaux à fond noir) également -b sur la ligne de commande
+* Contrôle+i : Afficher/Masquer les index également -i sur la ligne de commande
+* Contrôle+n : Afficher/masquer les messages également -n sur la ligne de commande
+* Control+e : modifier une formule
+* Contrôle+d : supprimer des cellules
+* Contrôle+k : copie d'un groupe de cellules
+* Contrôle+x : déplacer un groupe de cellules
+* Contrôle+g : sauter à une cellule: écrire l,c. 
+* Contrôle+s : sauvegarde
+* Contrôle+w : sauvegarde sous 
+* Contrôle+f : sauvegarde les données brutes
+* Contrôle+r : permet de modifier le nombre de lignes et de colonnes affichés à l'écran: écrire l:c
+* Contrôle+q : permet de sortir
 
 
 
 # Installer tamgucalc
 
 Vous pouvez trouver "tamgucalc" à: [tamgucalc.tmg](https://github.com/naver/tamgu/blob/master/examples/miscelleaneous/tamgucalc.tmg)
+Une version *plus avancée* avec contrôle de la souris est disponible ici: tamgucalc_mc.tmg
 
 Pour exécuter "tamgucalc" vous devez aussi vous procurer l'interpréteur "tamgu" dont des versions précompilées sont disponibles à: 
 
