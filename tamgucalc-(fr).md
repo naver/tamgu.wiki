@@ -14,6 +14,8 @@ Par défaut, la feuille utilise les dimensions de votre terminal pour définir l
 
 Pour rentrer une valeur, il suffit de se positionner sur une cellule avec les flèches et d'entrer votre valeur. Vous pouvez alors passer à la cellule suivante avec les flèches ou appuyer sur la touche "entrée". Une cellule peut contenir des chiffres, des formules ou des labels.
 
+Vous pouvez aussi utiliser la souris pour positionner le curseur sur une cellule particulière ou pour sélectionner un groupe de cellules.
+
 ## Entrer une formule Lisp
 
 Pour entrer une formule, il suffit de se positionner sur une cellule et de taper: '('. Lorsque votre formule est terminée, le système vérifie que les parenthèses s'équilibrent et il vous affiche le message: "Ready to compute". 
@@ -35,8 +37,6 @@ Le choix d'une cellule apparaît sous la forme suivant:
 * mat[l:][a:b]: 'l' est le numéro de ligne, 'a,b' sont les colonnes de 'a' à 'b' sur la ligne 'l'.
 
 Notez, l'utilisation de "l:" et ":c" pour identifier lignes et colonnes.
-
-**Important**: Les choix des colonnes et des lignes se traduisent sous la forme de vecteurs Tamgu, ce qui explique que dans les formules qui traduisent vos sélections, 'b' sera toujours "sélection + 1".
 
 ### Plusieurs lignes et colonnes
 
