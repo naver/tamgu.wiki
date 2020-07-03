@@ -4,11 +4,11 @@
 
 Ce tableur, extrêmement léger, se lance instantanément dans votre terminal. Il vous permet de saisir des nombres, de définir des labels mais surtout de rentrer des formules numériques en Lisp. Vous pouvez ensuite sauvegarder vos feuilles de calcul avec leurs formules dans un fichier CSV. Vous pouvez aussi exporter vos feuilles en ne conservant que les données brutes.
 
-Le code fait moins de 1000 lignes et est entièrement modifiable à votre convenance, si vous désirez rajouter vos propres options.
+Le code fait moins de 2000 lignes et est entièrement modifiable à votre convenance, si vous désirez rajouter vos propres options.
 
 ## Initialisation
 
-Par défaut, la feuille utilise les dimensions de votre terminal pour définir le nombre de lignes et de colonnes.
+Par défaut, le tableur utilise les dimensions de votre terminal pour définir le nombre de lignes et de colonnes. La taille d'une colonne est 10 par défaut. L'ensemble de ces dimensions peut être modifié au sein du tableur. Notez que lorsque vous modifiez ces dimensions, celles-ci sont sauvegardés dans votre feuille de calcul.
 
 ## Entrer une valeur
 
@@ -121,6 +121,18 @@ La cellule prend alors le nom de cette fonction. Vous pouvez désormais l'utilis
 ```Lisp
 (avg mat[:1][1:8])) 
  ```
+
+## Formules plus traditionnelles
+
+Il est possible aussi de rentrer des formules traditionnelles (regular formulas) en commençant votre définition avec un "=" and en finissant avec un ";".
+
+```C++
+= mat[1:2] + mat[2:4] - ln(mat[3:4];
+```
+
+## Valeurs Complexes
+
+Certaines valeurs sont disponibles telles que: _pi, _phi, _tau et _e. Vous pouvez les utiliser directement dans votre code. Notez que lorsque vous tapez l'une de ces valeurs dans une formule, elles sont remplacées par leur nom grec.
 
 ## Fonctions supplémentaires
 
