@@ -1,7 +1,5 @@
 # TAMGU WIKI
 
-## [jag:-a simple terminal editor with syntax highlighting](https://github.com/naver/tamgu/wiki/jag:-a-simple-terminal-editor-with-syntax-highlighting)
-
 ## [1.-IMPLEMENTATION](https://github.com/naver/tamgu/wiki/1.-IMPLEMENTATION-(en))
 ### [1.1 Compiling on Windows](https://github.com/naver/tamgu/wiki/1.1-Compiling-on-Windows)
 ### [1.2 Compiling-on Mac OS](https://github.com/naver/tamgu/wiki/1.2-Compiling-on-Mac-OS)
@@ -19,3 +17,5 @@
 ## [5. The very horrific story of the reference counter](https://github.com/naver/tamgu/wiki/5.-The-very-horrific-story-of-the-reference-counter)
 ## [6. Annotation Rules](https://github.com/naver/tamgu/wiki/6.-Annotation-Rules)
 ## [7. Lisp](https://github.com/naver/tamgu/wiki/7.-Lisp-Interpreter)
+
+## [jag:-a simple terminal editor with syntax highlighting](https://github.com/naver/tamgu/wiki/jag:-a-simple-terminal-editor-with-syntax-highlighting)
