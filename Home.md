@@ -18,7 +18,7 @@
 * [3.3 Template for a ring](https://github.com/naver/tamgu/wiki/3.3-atomic_ring:-A-template-for-a-quasi-lock-free-ring-implementation)
 ### 4. Intel's intrinsics instructions
 * [4.1 Speed up UTF8 string processing](https://github.com/naver/tamgu/wiki/4.1-Speed-up-UTF8-string-processing-with-Intel's-%22intrinsics%22-instructions-(en))
-* [4.2. Fast replacement in strings](https://github.com/naver/tamgu/wiki/4.2-Fast-replacement-in-strings(en))
-* [4.3 String Melody](https://github.com/naver/tamgu/wiki/4.3-String-Melody)
+* [4.2 String Melody](https://github.com/naver/tamgu/wiki/4.2-String-Melody)
+* [4.3. Fast replacement in strings](https://github.com/naver/tamgu/wiki/4.2-Fast-replacement-in-strings(en))
 
 ### [jag:-a simple terminal editor with syntax highlighting](https://github.com/naver/tamgu/wiki/jag:-a-simple-terminal-editor-with-syntax-highlighting)
