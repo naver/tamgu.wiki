@@ -1,13 +1,13 @@
 # TAMGU WIKI
 
-### Tamgu Implementation
+### 1. Tamgu Implementation
 * [Implementation](https://github.com/naver/tamgu/wiki/1.-IMPLEMENTATION-(en))
 * [1.1 Compiling on Windows](https://github.com/naver/tamgu/wiki/1.1-Compiling-on-Windows)
 * [1.2 Compiling-on Mac OS](https://github.com/naver/tamgu/wiki/1.2-Compiling-on-Mac-OS)
 * [1.3 Compiling on Linux](https://github.com/naver/tamgu/wiki/1.3-Compiling-on-Linux)
 * [1.4 Compiling libraries(Linux-&-Mac-OS)](https://github.com/naver/tamgu/wiki/1.4-Compiling-libraries-(Linux-&-Mac-OS))
 * [1.5 Compiling Python](https://github.com/naver/tamgu/wiki/1.5-Compiling-Python)
-### Paradigms in Tamgu
+### 2. Paradigms in Tamgu
 * [2.1 Taskell: the Haskell implementation in Tamgu](https://github.com/naver/tamgu/wiki/2.1-Taskell:-the-Haskell-implementation-in-Tamgu-(en))
 * [2.2 Annotation Rules](https://github.com/naver/tamgu/wiki/2.2-Annotation-Rules)
 * [2.3 Lisp](https://github.com/naver/tamgu/wiki/2.3-Lisp-Interpreter)
