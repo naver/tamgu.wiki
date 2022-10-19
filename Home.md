@@ -23,5 +23,5 @@
 * [4.3 Fast search in strings](https://github.com/naver/tamgu/wiki/4.3-Ultra-fast-sub-string-search-(en))
 * [4.4 Fast replacement in strings](https://github.com/naver/tamgu/wiki/4.4-Fast-replacement-in-strings(en))
 
-### Jag
+### 5. Jag
 * [jag:-a simple terminal editor with syntax highlighting](https://github.com/naver/tamgu/wiki/jag:-a-simple-terminal-editor-with-syntax-highlighting)
