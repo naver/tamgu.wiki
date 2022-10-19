@@ -24,5 +24,6 @@
 * [4.4 Fast replacement in strings](https://github.com/naver/tamgu/wiki/4.4-Fast-replacement-in-strings(en))
 
 ### 5. Miscellaneous 
+* [Language Manual](https://github.com/naver/tamgu/blob/master/docs/tamgu.pdf)
 * [jag:-a simple terminal editor with syntax highlighting](https://github.com/naver/tamgu/wiki/jag:-a-simple-terminal-editor-with-syntax-highlighting)
 * [tamgucalc spreadsheet](https://github.com/naver/tamgu/wiki/tamgucalc-(en))
