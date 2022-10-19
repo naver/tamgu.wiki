@@ -11,7 +11,7 @@
 * [2.2 Annotation Rules](https://github.com/naver/tamgu/wiki/2.2-Annotation-Rules)
 * [2.3 Lisp](https://github.com/naver/tamgu/wiki/2.3-Lisp-Interpreter)
 * [2.4 Tamgu as a scripting language](https://github.com/naver/tamgu/wiki/2.4-Tamgu-as-a-scripting-language)
-* [2.5] [Predicate Engine](https://github.com/naver/tamgu/wiki/2.5-Predicate-Engine-in-Tamgu-(en))
+* [2.5 Predicate Engine](https://github.com/naver/tamgu/wiki/2.5-Predicate-Engine-in-Tamgu-(en))
 ### 3. Articles
 * [3.1 The very horrific story of the reference counter](https://github.com/naver/tamgu/wiki/3.1-The-very-horrific-story-of-the-reference-counter)
 * [3.2 Functional properties of objects](https://github.com/naver/tamgu/wiki/3.2-Functional-properties-of-objects-(en))
