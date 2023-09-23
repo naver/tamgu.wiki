@@ -1,5 +1,11 @@
 # TAMGU WIKI
 
+# Documentations
+* [English](https://github.com/naver/tamgu/blob/master/documentations/English/README.md)
+* [French](https://github.com/naver/tamgu/blob/master/documentations/French/README.md)
+* [Korean](https://github.com/naver/tamgu/blob/master/documentations/Korean/README.md)
+* [Spanish](https://github.com/naver/tamgu/blob/master/documentations/Spanish/README.md)
+
 ### 1. Tamgu Implementation
 * [Implementation](https://github.com/naver/tamgu/wiki/1.-IMPLEMENTATION-(en))
 * [1.1 Compiling on Windows](https://github.com/naver/tamgu/wiki/1.1-Compiling-on-Windows)
