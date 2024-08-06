@@ -23,6 +23,8 @@
 * [3.1 The very horrific story of the reference counter](https://github.com/naver/tamgu/wiki/3.1-The-very-horrific-story-of-the-reference-counter)
 * [3.2 Functional properties of objects](https://github.com/naver/tamgu/wiki/3.2-Functional-properties-of-objects-(en))
 * [3.3 Template for a ring](https://github.com/naver/tamgu/wiki/3.3-atomic_ring:-A-template-for-a-quasi-lock-free-ring-implementation)
+* [3.4 _Predicate Based Agent_ (PREDIBAG): Building Modern AI Agents with Tamgu's Predicate Engine](https://github.com/naver/tamgu/wiki/3.4-Building-Modern-AI-Agents-with-Tamgu's-Predicate-Engine)
+
 ### 4. Intel's intrinsics instructions
 * [4.1 Speed up UTF8 string processing](https://github.com/naver/tamgu/wiki/4.1-Speed-up-UTF8-string-processing-with-Intel's-%22intrinsics%22-instructions-(en))
 * [4.2 String Melody](https://github.com/naver/tamgu/wiki/4.2-String-Melody)
